@@ -16,7 +16,7 @@ jobs:
           while read -r name url; do
             [ -z "$name" ] && continue
             [ -f "photos-src/img/$name.jpg" ] && continue
-            curl -sSL --fail -o "photos-src/img/$name.jpg" "$url" || echo "FAILED $name"
+            sleep 2; curl -sSL --fail -A "wizard-media-fetch/1.0 (GitHub Actions)" -o "photos-src/img/$name.jpg" "$url" || echo "FAILED $name"
           done < photos-src/list.txt
       - name: Commit
         run: |
