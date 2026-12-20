@@ -39,3 +39,4 @@ for o in out:
     if k not in seen or o["cz"]: seen[k] = {**seen.get(k, {}), **o} if k in seen else o
 json.dump(sorted(seen.values(), key=lambda o: o["datum"][5:]), open("data/vyroci-2027-wikidata.json", "w"), ensure_ascii=False, indent=0)
 print("total", len(seen), file=sys.stderr)
+# run 1

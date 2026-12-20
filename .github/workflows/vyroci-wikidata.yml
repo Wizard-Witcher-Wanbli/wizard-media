@@ -1,6 +1,7 @@
 name: Vyroci Wikidata
 on:
-  workflow_dispatch:
+  push:
+    paths: ['tools/vyroci_wikidata.py']
 permissions:
   contents: write
 jobs:
