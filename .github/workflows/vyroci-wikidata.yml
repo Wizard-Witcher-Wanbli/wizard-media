@@ -1,0 +1,17 @@
+name: Vyroci Wikidata
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/vyroci_wikidata.py
+      - run: |
+          git config user.name "vyroci-bot"
+          git config user.email "actions@github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Výročí 2027: data z Wikidat"
+          git push
