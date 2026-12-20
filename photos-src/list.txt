@@ -130,3 +130,14 @@ v51-turner-svetlo-b https://upload.wikimedia.org/wikipedia/commons/3/39/Joseph_M
 v51-turner-norham-b https://upload.wikimedia.org/wikipedia/commons/3/33/Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg
 v51-turner-temeraire-b https://upload.wikimedia.org/wikipedia/commons/8/87/Joseph_Mallord_William_Turner_-_The_%27Fighting_Temeraire%27_tugged_to_her_Last_Berth_to_be_broken_up_-_WGA23175.jpg
 v51-mead-kanoe https://images.pexels.com/photos/35673375/pexels-photo-35673375.jpeg
+v52-friedrich-monch https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg?width=2400
+v52-latour-magdalena https://commons.wikimedia.org/wiki/Special:FilePath/Georges_de_La_Tour_-_The_Magdalen_with_the_Smoking_Flame_-_Google_Art_Project.jpg?width=1600
+v52-lustig-px31982062 https://images.pexels.com/photos/31982062/pexels-photo-31982062.jpeg
+v52-lustig-px29803708 https://images.pexels.com/photos/29803708/pexels-photo-29803708.jpeg
+v52-dietrich-tophat https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_(film)_1930_Josef_von_Sternberg,_director._Marlene_Dietrich,_cross_dress,_top_hat.jpg
+v52-dietrich-balkon https://commons.wikimedia.org/wiki/Special:FilePath/Marlene_Dietrich_in_Morocco.jpg
+v52-dietrich-tophat2 https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_(film)_1930._Josef_von_Sternberg,_director._Marlene_Dietrich_with_top_hat.jpg
+v52-masaccio-restaurace https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg?width=2000
+v52-banhtroi https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%A1nh_Tr%C3%B4i_N%C6%B0%E1%BB%9Bc.png?width=2000
+v52-chethangvien https://commons.wikimedia.org/wiki/Special:FilePath/Ch%C3%A8_Thang_Vi%C3%AAn_%E6%B9%AF%E5%9C%93_nh%C3%A2n_m%C3%A8_%C4%91en.jpg
+v52-tangyuan-px36865965 https://images.pexels.com/photos/36865965/pexels-photo-36865965.jpeg
