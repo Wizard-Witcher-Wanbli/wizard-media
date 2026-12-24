@@ -165,3 +165,4 @@ v27-kapr https://images.pexels.com/photos/22798645/pexels-photo-22798645.jpeg?au
 v27-morath https://images.pexels.com/photos/4754673/pexels-photo-4754673.jpeg?auto=compress&w=2400
 v27-myrdal https://commons.wikimedia.org/wiki/Special:FilePath/Alva_and_Gunnar_Myrdal_at_desk.jpg
 v27-myrdal2 https://commons.wikimedia.org/wiki/Special:FilePath/Alva_and_Gunnar_Myrdal_at_desk_(edited).jpg
+v27-matisse.jpg https://commons.wikimedia.org/wiki/Special:FilePath/La_Raie_verte,_par_Henri_Matisse.jpg?width=2048
