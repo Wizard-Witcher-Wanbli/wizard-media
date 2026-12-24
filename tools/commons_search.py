@@ -8,7 +8,7 @@ def get(params):
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             return json.load(urllib.request.urlopen(req, timeout=60))
         except Exception as e:
-            time.sleep(5 * (i + 1))
+            time.sleep(20 * (i + 1))
     return {}
 os.makedirs("data", exist_ok=True)
 out = open("data/commons-search.txt", "w", encoding="utf-8")
@@ -21,4 +21,4 @@ for q in Q:
         ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})
         g = lambda k: (m.get(k, {}).get("value") or "").replace("\n", " ")[:120]
         out.write(f"{p['title']} | {ii.get('width')}x{ii.get('height')} | {g('LicenseShortName')} | {g('Artist')} | {g('DateTimeOriginal')} | {ii.get('url')}\n")
-    out.flush(); time.sleep(2)
+    out.flush(); time.sleep(8)
