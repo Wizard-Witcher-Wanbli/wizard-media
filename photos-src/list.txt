@@ -169,3 +169,9 @@ v27-matisse.jpg https://commons.wikimedia.org/wiki/Special:FilePath/La_Raie_vert
 v27-bartolini-ingres.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Ingres_-_LORENZO_BARTOLINI,_1820.jpg
 v27-sakamoto-piano.jpg https://images.pexels.com/photos/37788641/pexels-photo-37788641.jpeg?auto=compress&w=2400
 v27-armitage-family.jpg https://images.pexels.com/photos/4466894/pexels-photo-4466894.jpeg?auto=compress&w=2400
+v27-rilke-letter.jpg https://images.pexels.com/photos/34923444/pexels-photo-34923444.jpeg?auto=compress&w=2400
+v27-rilke-window.jpg https://images.pexels.com/photos/29803708/pexels-photo-29803708.jpeg?auto=compress&w=2400
+v27-casals-piano.jpg https://images.pexels.com/photos/11858825/pexels-photo-11858825.jpeg?auto=compress&w=2400
+v27-casals-piano2.jpg https://images.pexels.com/photos/8222319/pexels-photo-8222319.jpeg?auto=compress&w=2400
+v27-spurzheim-chart.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dr_Spurzheim_phrenology_chart_cph3g04556u.jpg
+v27-spurzheim-pix.jpg https://commons.wikimedia.org/wiki/Special:FilePath/PhrenologyPix.jpg
